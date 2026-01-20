@@ -1,0 +1,190 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title>Concert Master</title>
+        <link src="css/style.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <main>
+            <header>
+                <div>
+                    <div>
+                        <div>Concert Master</div>
+                        <div>Zarządzanie koncertem</div>
+                    </div>
+
+                    <div>
+                        <input type="button" id="save-button">
+                        <input type="button" id="load-button">
+                    </div>
+                </div>
+            </header>   
+
+            <article>
+                <section id="info-section">
+                    <h2>Informacje ogólne</h2>
+
+                    <div>
+                        <div>
+                            <div>
+                                <label for="event-name">Nazwa wydarzenia</label>
+                                <input type="text" id="event-name" required>
+                            </div>
+                            
+                            <div>
+                                <label for="event-place">Miejsce</label>
+                                <input type="text" id="event-place" required>
+
+                                <div id="event-map-container">
+                                    <!-- Tutaj będzie integracja z mapami -->
+                                </div>
+                            </div>                            
+
+                            <div>
+                                <label for="event-description">Opis</label>
+                                <textarea id="event-description"></textarea>
+                            </div>
+                            
+                            <div>
+                                <label for="event-fb-link">Link do wydarzenia na Facebooku</label>
+                                <input type="text" id="event-fb-link">
+                                <input type="button" id="event-fb-link-go" value="Przejdź do wydarzenia">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label for="event-poster">Plakat wydarzenia</label>
+
+                            <div id="event-poster-container">
+                                <!--
+                                Tutaj jeżeli będzie zdjęcie, to jest zdjęcie z opcjami "zmień zdjęcie" i "usuń zdjęcie",
+                                a jak nie to przycisk "dodaj zdjęcie"
+                                -->
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2>Kalendarz</h2>
+
+                    <div>
+                        <!--
+                        To będzie kalendarz wydarzenia - opcja podglądu miesięcznego oraz listy "tasków"
+                        Opcje typu nazwa, opis, kogo dotyczy, gdzie się odbywa
+                        Będzie kilka kategorii wydarzenia - spotkanie, próba, wywiad, występ, oraz "inne"
+                        Z "taska" będzie opcja utworzenia szkieletu posta na fb: treść
+                        -->
+                    </div>
+                </section>
+            
+                <section id="people-section">
+                    <h2>Osoby</h2>
+
+                    <div>
+                        <div id="managers-container">
+                            <h3>Zarząd</h3>
+
+                            <div>
+                                <!-- Opcja zaproszenia istniejącego albo dodanie jako "gościa" -->
+                            </div>
+                        </div>
+
+                        <div id="artists-container">
+                            <h3>Artyści</h3>
+
+                            <div>
+                                <!-- Opcja zaproszenia istniejącego albo dodanie jako "gościa" -->
+                            </div>
+                        </div>
+
+                        <div id="other-container">
+                            <h3>Inni</h3>
+
+                            <div>
+                                <!-- Opcja zaproszenia istniejącego albo dodanie jako "gościa" -->
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="sponsors-section">
+                    <h2>Sponsorzy</h2>
+
+                    <div>
+                        <!-- Opcja zaproszenia istniejącego albo dodanie jako "gościa" -->
+                    </div>
+                </section>
+
+                <section id="patronage-section">
+                    <h2>Patronat</h2>
+
+                    <div>
+                        <!-- Opcja zaproszenia istniejącego albo dodanie jako "gościa" -->
+                    </div>
+                </section>
+
+                <section id="income-section">
+                    <h2>Wpływy</h2>
+
+                    <div>
+                        <!-- 
+                        Wpływy będą w tabeli, będzie "dodaj wpływ" oraz opcje:
+                        Nazwa wpływu, opis wpływu, można przypisać osobę/sponsora
+                        Można dodać wydarzenie, którego wpływ dotyczy
+                        -->
+
+                    </div>
+                </section>
+
+                <section id="cost-section">
+                    <h2>Koszty</h2>
+
+                    <div>
+                        <!--
+                        Koszty będą w tabeli, będzie "dodaj koszt" oraz opcje:
+                        Nazwa kosztu, opis kosztu, można też przypisać osobę z sekcji "osoby" do kosztu
+                        Można dodać wydarzenie, którego koszt dotyczy
+                        -->
+                    </div>
+                </section>
+
+                <section id="summary-section">
+                    <h2>Podsumowanie</h2>
+
+                    <div>
+                        <!-- 
+                        Tutaj będą wyliczane wszystkie informacje
+                        Koszty ogólne, koszty szczegółowe (np. na osobę)
+                        Przychody ogólne, przychody szczegółowe (np. ile z jakiego źródła)
+                        Może jakieś wykresy, na co się zje najwięcej, na co najmniej?
+
+                        Dodatkowo, opcja pobrania wszystkich materiałów, wraz z podsumowaniem AI
+                        Pobierze się wtedy ZIP z odpowiednim drzewe folderów zawierający opisy osób,
+                        przedsięwzięcia, dołączone zdjęcia itd.
+                        -->
+                    </div>
+                </section>
+
+                <section id="help-section">
+                    <h2>Pomoc</h2>
+
+                    <div>
+                        <!--
+                        AI Posty na fb
+                        AI sugestie, co jeszcze warto zrobić
+                        AI Podsumowania
+                        -->
+                    </div>
+                </section>
+            </article>
+
+            <footer>
+                &copy; Przemysław Kojs 2026
+            </footer>
+
+            <script src="js/index.js"></script>
+        </main>        
+    </body>
+</html>
